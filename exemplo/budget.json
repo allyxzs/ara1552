@@ -1,0 +1,35 @@
+{
+  "year": 2026,
+  "items": [
+    {
+      "area": "Health",
+      "planned": 1200000,
+      "executed": 1140000
+    },
+    {
+      "area": "Education",
+      "planned": 950000,
+      "executed": 902500
+    },
+    {
+      "area": "Transport",
+      "planned": 600000,
+      "executed": 318000
+    },
+    {
+      "area": "Culture",
+      "planned": 180000,
+      "executed": 196200
+    },
+    {
+      "area": "Environment",
+      "planned": 240000,
+      "executed": 228000
+    },
+    {
+      "area": "Security",
+      "planned": 700000,
+      "executed": 665000
+    }
+  ]
+}
